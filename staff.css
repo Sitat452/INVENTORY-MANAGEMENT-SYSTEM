@@ -1,0 +1,166 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body{
+
+    background:#f4f6f9;
+
+}
+
+.container{
+
+    display:flex;
+
+}
+
+.sidebar{
+
+    width:250px;
+    height:100vh;
+    background:#1f2937;
+    position:fixed;
+
+}
+
+.logo{
+
+    color:white;
+    text-align:center;
+    font-size:24px;
+    padding:25px;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+    margin-top:20px;
+
+}
+
+.sidebar li a{
+
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:18px 25px;
+
+}
+
+.sidebar li:hover,
+.sidebar .active{
+
+    background:#2563eb;
+
+}
+
+.main-content{
+
+    margin-left:250px;
+    width:calc(100% - 250px);
+    padding:30px;
+
+}
+
+.page-title{
+
+    margin-bottom:25px;
+
+}
+
+.form-container,
+.table-container{
+
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    margin-bottom:30px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+
+}
+
+.form-grid{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+
+}
+
+.form-group{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+label{
+
+    margin-bottom:8px;
+    font-weight:bold;
+
+}
+
+input,
+select{
+
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+
+}
+
+button{
+
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    background:#2563eb;
+    color:white;
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+
+}
+
+th,
+td{
+
+    padding:15px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+
+}
+
+th{
+
+    background:#2563eb;
+    color:white;
+
+}
+
+.edit{
+
+    background:#2563eb;
+    margin-right:5px;
+
+}
+
+.delete{
+
+    background:#dc2626;
+
+}

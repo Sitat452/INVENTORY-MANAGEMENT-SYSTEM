@@ -1,0 +1,165 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+.container{
+    display:flex;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#1f2937;
+    position:fixed;
+}
+
+.logo{
+    color:white;
+    text-align:center;
+    font-size:24px;
+    padding:25px;
+}
+
+.sidebar ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.sidebar li a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:18px 25px;
+}
+
+.sidebar li:hover,
+.sidebar .active{
+    background:#2563eb;
+}
+
+/* ================= MAIN CONTENT ================= */
+
+.main-content{
+    margin-left:250px;
+    width:calc(100% - 250px);
+    padding:30px;
+}
+
+.page-title{
+    margin-bottom:30px;
+}
+
+/* ================= CARDS ================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    margin-bottom:35px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#555;
+}
+
+.card h2{
+    color:#2563eb;
+}
+
+/* ================= REPORTS ================= */
+
+.reports-list{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.report-item{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.report-item h3{
+    margin-bottom:8px;
+}
+
+.report-item p{
+    color:#666;
+}
+
+.report-item button{
+    padding:10px 20px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* ================= PRINT BUTTON ================= */
+
+.print-section{
+    margin-top:35px;
+    text-align:right;
+}
+
+#printBtn{
+    padding:12px 25px;
+    background:#16a34a;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* ================= PRINT MODE ================= */
+
+@media print {
+
+    .sidebar{
+        display:none;
+    }
+
+    .main-content{
+        margin-left:0;
+        width:100%;
+    }
+
+    .reports-list,
+    #printBtn,
+    .print-section{
+        display:none;
+    }
+
+    body{
+        background:white;
+    }
+
+    .card{
+        box-shadow:none;
+        border:1px solid #ddd;
+    }
+}

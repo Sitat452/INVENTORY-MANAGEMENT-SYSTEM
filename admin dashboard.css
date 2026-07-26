@@ -1,0 +1,201 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+.container{
+    display:flex;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#1f2937;
+    color:white;
+    position:fixed;
+    display:flex;
+    flex-direction:column;
+}
+
+.logo{
+    text-align:center;
+    padding:25px 15px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.logo h2{
+    margin-bottom:5px;
+}
+
+.logo p{
+    font-size:14px;
+    color:#d1d5db;
+}
+
+.menu{
+    list-style:none;
+    margin-top:20px;
+    flex:1;
+}
+
+.menu li{
+    margin:5px 10px;
+    border-radius:6px;
+}
+
+.menu li a{
+    display:block;
+    padding:14px 18px;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    transition:.3s;
+}
+
+.menu li a:hover,
+.menu .active a{
+    background:#2563eb;
+}
+
+.logout{
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,.1);
+}
+
+.logout a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    background:#dc2626;
+    text-align:center;
+    padding:12px;
+    border-radius:6px;
+}
+
+.logout a:hover{
+    background:#b91c1c;
+}
+
+/* ================= MAIN ================= */
+
+.main-content{
+    margin-left:250px;
+    width:calc(100% - 250px);
+    padding:25px;
+}
+
+.topbar{
+    margin-bottom:25px;
+}
+
+/* ================= CARDS ================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#555;
+    font-size:14px;
+}
+
+.card h1{
+    margin-top:10px;
+    color:#2563eb;
+    font-size:26px;
+}
+
+/* ================= CHART (FIXED PROPER SIZE) ================= */
+
+.chart-container{
+    margin-top:20px;
+    background:white;
+    padding:12px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+
+    /* 🔥 FIXED SIZE (SMALL DASHBOARD STYLE) */
+    height:180px;
+    max-height:180px;
+
+    width:100%;
+    max-width:850px;
+    margin-left:auto;
+    margin-right:auto;
+
+    overflow:hidden;
+}
+
+.chart-container canvas{
+    width:100% !important;
+    height:160px !important;
+}
+
+/* ================= QUICK ACTIONS ================= */
+
+.quick-actions{
+    margin:25px 0;
+}
+
+.quick-actions button{
+    padding:10px 16px;
+    margin-right:8px;
+    border:none;
+    border-radius:6px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.quick-actions button:hover{
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+/* ================= ACTIVITIES ================= */
+
+.activities{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    margin-top:20px;
+}
+
+.activities h2{
+    margin-bottom:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
