@@ -1,0 +1,58 @@
+This is the database table for user the staff come and copy as you transfer to the other machine
+
+CREATE TABLE users (
+
+    id INT AUTO_INCREMENT PRIMARY KEY,
+
+    fullname VARCHAR(100) NOT NULL,
+
+    username VARCHAR(50) NOT NULL UNIQUE,
+
+    email VARCHAR(100) NOT NULL,
+
+    phone VARCHAR(20) NOT NULL,
+
+    password VARCHAR(255) NOT NULL,
+
+    role VARCHAR(20) DEFAULT 'Staff'
+
+);
+
+🚀 STEP 1 — CREATE PRODUCTS TABLE (DATABASE)
+Run this in phpMyAdmin inside stockwise:
+CREATE TABLE products (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    product_name VARCHAR(100),
+    category VARCHAR(50),
+    supplier VARCHAR(100),
+    buying_price DECIMAL(10,2),
+    selling_price DECIMAL(10,2),
+    quantity INT,
+    min_stock INT,
+    image VARCHAR(255),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE stockin (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    product_id INT NOT NULL,
+    previous_stock INT NOT NULL,
+    quantity_added INT NOT NULL,
+    new_stock INT NOT NULL,
+    remarks TEXT,
+    stock_date DATE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (product_id) REFERENCES products(id)
+    ON DELETE CASCADE
+);
+
+
+CREATE TABLE sales (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    product_id INT NOT NULL,
+    product_name VARCHAR(100),
+    quantity_sold INT NOT NULL,
+    selling_price DECIMAL(10,2),
+    total_amount DECIMAL(10,2),
+    sold_by VARCHAR(100),
+    sale_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
